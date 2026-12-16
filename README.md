@@ -107,5 +107,5 @@ Intel, OpenVINO, Microsoft, Megvii and other names are their trademarks. No affi
 
 Old README here was the early detect → center → follow note. This page is 0.9.0.
 
-olesha-ai
+olesha-ai@proton.me
 
